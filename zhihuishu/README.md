@@ -4,7 +4,7 @@
 > **它不判断答案，答案由你自己出。**
 
 [![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](https://nodejs.org)
-[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-blue)](../LICENSE)
 
 ---
 
@@ -34,9 +34,11 @@
 ## 怎么用
 
 ```bash
-git clone https://github.com/Maltts/zhihuishu-mastery.git
-cd zhihuishu-mastery
+git clone https://github.com/Maltts/online-course-toolkit.git
+cd online-course-toolkit/zhihuishu
 ```
+
+Windows 资料目录为 `%LOCALAPPDATA%\OnlineCourseToolkit\zhihuishu\profile`。首次使用新版可能需要重新登录。旧 `profile/` 不会被迁移或删除，请勿分享或提交。
 
 1. 双击 **`启动.bat`**，会弹出一个带调试端口的独立浏览器窗口
 2. 在这个窗口里登录智慧树，进入课程，打开 **「掌握度」页面**（能看到一排知识点卡片的那个）
@@ -78,7 +80,7 @@ cd zhihuishu-mastery
 
 ## 它靠什么定位页面元素
 
-智慧树这个页面没提供 API，所有操作都落在 DOM 上。以下是实测可用的选择器（2026-10）：
+智慧树这个页面没提供 API，所有操作都落在 DOM 上。以下选择器来自 2026 年 10 月的测试，平台更新后需要重新核对。
 
 | 用途 | 选择器 | 说明 |
 |---|---|---|
@@ -166,10 +168,10 @@ node mastery.mjs
 
 ## 相关项目
 
-- **[yuketang-multispeed](https://github.com/Maltts/yuketang-multispeed)** — 雨课堂视频 5 倍速自动连播，同一套 CDP 技术栈，含「为什么 5 倍是上限」的实测数据
+- **[雨课堂倍速](../yuketang/README.md)** — 雨课堂视频 5 倍速自动连播，同一套 CDP 技术栈，含「为什么 5 倍是上限」的实测数据
 
 ---
 
 ## License
 
-[MIT](LICENSE)
+[MIT](../LICENSE)

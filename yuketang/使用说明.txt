@@ -24,8 +24,9 @@
 
 
 【怎么用（三步）】
-1. 把整个 yuketang-boost 文件夹拷到新电脑，位置随意（比如 D 盘根目录）。
-   注意：要拷整个文件夹，不能只拷 启动.bat。
+1. 从 online-course-toolkit 仓库获取 yuketang 子目录中的工具文件。
+   不要复制旧 profile 目录。新版在 %LOCALAPPDATA%\OnlineCourseToolkit\yuketang\profile 保存资料。
+   旧资料会保留，首次使用新版可能需要重新登录。
 
 2. 双击文件夹里的「启动.bat」。
    会弹出一个专门的浏览器窗口（和你平时的浏览器互不影响）。

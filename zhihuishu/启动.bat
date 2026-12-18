@@ -1,5 +1,6 @@
 @echo off
 chcp 65001 >nul
+setlocal DisableDelayedExpansion
 title 智慧树掌握度助手
 cd /d "%~dp0"
 
@@ -31,8 +32,20 @@ pause
 exit /b
 
 :HAVEEDGE
+if not defined LOCALAPPDATA goto PROFILE_ERROR
+set "PROFILE=%LOCALAPPDATA%\OnlineCourseToolkit\zhihuishu\profile"
+if not exist "%PROFILE%\" mkdir "%PROFILE%"
+if not exist "%PROFILE%\" goto PROFILE_ERROR
+goto PROFILE_READY
+
+:PROFILE_ERROR
+echo [错误] 无法创建仓库外的浏览器资料目录，请检查 LOCALAPPDATA 和写入权限。
+pause
+exit /b 1
+
+:PROFILE_READY
 echo [第 1 步] 正在打开专用浏览器窗口...
-start "" "%EDGE%" --remote-debugging-port=9223 --user-data-dir="%~dp0profile" --no-first-run --no-default-browser-check "https://studywisdomh5.zhihuishu.com/"
+start "" "%EDGE%" --remote-debugging-port=9223 --user-data-dir="%PROFILE%" --no-first-run --no-default-browser-check "https://studywisdomh5.zhihuishu.com/"
 echo.
 echo [第 2 步] 请在浏览器里完成：
 echo          - 登录智慧树

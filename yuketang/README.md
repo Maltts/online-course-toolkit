@@ -3,7 +3,7 @@
 > 通过 Chrome DevTools 协议把雨课堂课程视频锁定在 **5 倍速**自动连播，直到整门课的视频全部完成。
 
 [![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](https://nodejs.org)
-[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-blue)](../LICENSE)
 
 ---
 
@@ -46,9 +46,11 @@
 ### 三步
 
 ```bash
-git clone https://github.com/Maltts/yuketang-multispeed.git
-cd yuketang-multispeed
+git clone https://github.com/Maltts/online-course-toolkit.git
+cd online-course-toolkit/yuketang
 ```
+
+Windows 资料目录为 `%LOCALAPPDATA%\OnlineCourseToolkit\yuketang\profile`。首次使用新版可能需要重新登录。旧 `profile/` 不会被迁移或删除，请勿分享或提交。
 
 1. 双击 `启动.bat`（Windows），会打开一个带调试端口的独立浏览器窗口
 2. 在该窗口登录雨课堂，进入课程并点开任意一个视频
@@ -60,7 +62,7 @@ macOS / Linux 手动等价命令：
 # 终端 A
 "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge" \
   --remote-debugging-port=9223 \
-  --user-data-dir="$PWD/profile" \
+  --user-data-dir="$HOME/.local/share/OnlineCourseToolkit/yuketang/profile" \
   https://www.yuketang.cn/v2/web/index
 
 # 终端 B（登录进课程后）
@@ -164,10 +166,10 @@ for (var i = es.length - 1; i >= 0; i--) {
 
 ## 相关项目
 
-- **[zhihuishu-mastery](https://github.com/Maltts/zhihuishu-mastery)** — 智慧树「掌握度」半自动练习助手，同一套 CDP 技术栈
+- **[智慧树助手](../zhihuishu/README.md)** — 智慧树「掌握度」半自动练习助手，同一套 CDP 技术栈
 
 ---
 
 ## License
 
-[MIT](LICENSE)
+[MIT](../LICENSE)
